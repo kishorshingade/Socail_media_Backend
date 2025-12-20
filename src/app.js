@@ -16,7 +16,7 @@ app.use(cookieParser());
 app.use(cors({
   origin: "https://socail-media-frontend-nine.vercel.app/",
   credentials: true
-}))
+}));
 
 
 app.use("/", authRouter);
